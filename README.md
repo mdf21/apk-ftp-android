@@ -136,3 +136,8 @@ Jika Anda ingin memasang langsung aplikasinya ke HP lain tanpa Android Studio:
    * Ketuk ikon titik tiga pada file untuk **Download**, **Ganti Nama**, atau **Hapus**.
    * File yang diunduh tersimpan otomatis di: `Penyimpanan Internal > Download > FTP_Downloads`.
 
+---
+## MIT License
+
+Copyright (c) 2026 MDF Media.
+
